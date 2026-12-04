@@ -4,3 +4,10 @@ __pycache__/
 .env
 .vscode/
 .idea/
+# Client data - never upload
+data/raw/
+data/processed/*.csv
+data/rejects/*.csv
+
+# Jupyter temporary files
+.ipynb_checkpoints/
