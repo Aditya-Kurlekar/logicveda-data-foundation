@@ -11,3 +11,5 @@ data/rejects/*.csv
 
 # Jupyter temporary files
 .ipynb_checkpoints/
+
+data/dashboard_data.csv
